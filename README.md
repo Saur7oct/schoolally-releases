@@ -1,1 +1,1 @@
-# -schoolally-releases
+# schoolally-releases
